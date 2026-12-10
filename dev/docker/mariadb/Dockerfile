@@ -1,1 +1,1 @@
-FROM mariadb:11.8.9
+FROM mariadb:11.8.10
